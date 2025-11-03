@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>لوحة الموظف</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>لوحة الموظف</h1>
+        <nav>
+            <a href="settings.html">الإعدادات</a>
+            <a href="index.html">تسجيل الخروج</a>
+        </nav>
+    </header>
+    <main>
+        <div id="tasks-list">
+            <!-- المهام ستظهر هنا ديناميكيًا -->
+        </div>
+        <div id="filters">
+            <label>فلترة حسب المشروع:</label>
+            <select id="project-filter">
+                <option value="">الكل</option>
+            </select>
+            <label>فلترة حسب التاريخ:</label>
+            <input type="date" id="date-filter">
+            <button onclick="filterTasks()">تطبيق الفلتر</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
